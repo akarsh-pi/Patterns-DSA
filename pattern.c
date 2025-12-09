@@ -3,30 +3,18 @@
 int main(){
 int n;
 scanf("%d", &n);
+int x=(n-1)*2;
 for(int i=1; i<=n; i++){
-    if(i%2==0){
-        for(int j=1; j<=i; j++){
-            if(j%2==0){
-                printf("1 ");
-            }
-            else if(j%2!=0){
-                printf("0 ");
-            }
-        }
+    for(int j=1; j<=i; j++){
+        printf("%d", j);
     }
-    else if(i%2!=0){
-        for(int j=1; j<=i; j++){
-            if(j%2==0){
-                printf("0 ");
-            }
-            else if(j%2!=0){
-                printf("1 ");
-            }
-        }
+    for(int k=x; k>=1; k--){
+        printf(" ");
     }
+    for(int l=i; l>=1; l--){
+        printf("%d", l);
+    }
+x-=2;
 printf("\n");
 }
 }
-
-
-
