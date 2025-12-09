@@ -4,16 +4,27 @@ int main(){
 int n;
 scanf("%d", &n);
 for(int i=1; i<=n; i++){
-    for(int j=1; j<=i; j++){
-        printf("*");
+    if(i%2==0){
+        for(int j=1; j<=i; j++){
+            if(j%2==0){
+                printf("1 ");
+            }
+            else if(j%2!=0){
+                printf("0 ");
+            }
+        }
     }
-    printf("\n");
-}
-for(int i=n; i>=1; i--){
-    for(int j=1; j<=i; j++){
-        printf("*");
+    else if(i%2!=0){
+        for(int j=1; j<=i; j++){
+            if(j%2==0){
+                printf("0 ");
+            }
+            else if(j%2!=0){
+                printf("1 ");
+            }
+        }
     }
-    printf("\n");
+printf("\n");
 }
 }
 
